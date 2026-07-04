@@ -1,0 +1,179 @@
+.search {
+    width: 320px;
+}
+
+.area {
+    width: 90vw;
+    height: 100px;
+}
+
+.custom-dropdown {
+    width: calc(100vw - 40px);
+    background-color: red;
+    margin: auto;
+    padding: 10px;
+    position: absolute;
+    z-index: 9;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+}
+
+#cate:hover~.custom-dropdown {
+    opacity: 1;
+}
+
+.dw-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.dw-logo~span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #000;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.payment-strip {
+    background-color: #fcbf1e;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+}
+
+.product-card {
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: 0.5s ease;
+}
+
+.product-card:hover {
+    border-radius: 10px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.174);
+    transition: 0.5s ease;
+}
+
+.product-badge {
+    position: absolute;
+    top: 2%;
+    left: 4%;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+.product-img-wrap {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+}
+
+.product-img-wrap img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-feature-strip {
+    background-color: #fcbf1e;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.color-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(0, 0, 0, 0.19);
+}
+
+.rating {
+    background-color: #fff;
+    padding: 1px 8px;
+}
+
+.col {
+    color: #fcbf1e;
+}
+
+
+
+.deals-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+
+.deals-tabs .nav-link {
+    color: #212529;
+    background-color: transparent;
+    border-radius: 50px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    border: none;
+}
+
+.deals-tabs .nav-link.active {
+    background-color: #e9ecef;
+    color: #000;
+}
+
+img {
+    border-radius: 10px;
+}
+
+
+.category-wrapper {
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.category-item {
+    min-width: 110px;
+    color: #000;
+}
+
+.category-img {
+    width: 85px;
+    height: 85px;
+    margin: auto;
+    border-radius: 50%;
+    background: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-item h6 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.category-wrapper a {
+    text-decoration: none;
+    text-align: center;
+}
